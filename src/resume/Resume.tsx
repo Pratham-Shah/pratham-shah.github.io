@@ -1,5 +1,4 @@
 import { profile } from '../content/profile'
-import { FACE_COLORS } from '../scene/runtime'
 
 const host = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '')
 
@@ -7,18 +6,13 @@ export function Resume() {
   return (
     <>
       <nav className="r-bar">
-        <a href="../">← Back to the cube</a>
-        <button onClick={() => print()}>Print or save as PDF</button>
+        <a href="../">Back</a>
+        <button type="button" onClick={() => print()}>
+          Print
+        </button>
       </nav>
       <main className="r-page">
         <header className="r-head">
-          <div className="r-mark" aria-hidden>
-            {Object.values(FACE_COLORS)
-              .concat(FACE_COLORS.work, FACE_COLORS.projects, FACE_COLORS.stack)
-              .map((c, i) => (
-                <span key={i} style={{ background: c }} />
-              ))}
-          </div>
           <div>
             <h1>{profile.name}</h1>
             <p className="r-role">

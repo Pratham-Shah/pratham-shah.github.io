@@ -1,13 +1,14 @@
-@import '@fontsource-variable/geist/wght.css';
-@import '@fontsource-variable/geist-mono/wght.css';
+@import '@fontsource-variable/inter/opsz.css';
+@import '@fontsource-variable/geist-mono/index.css';
 
 :root {
-  --bg: #f3efe7;
-  --paper: #fffdf9;
-  --fg: #141413;
-  --fg-2: rgb(20 20 19 / 0.68);
-  --line: rgb(20 20 19 / 0.1);
-  font-family: 'Geist Variable', system-ui, sans-serif;
+  --bg: #f3f0e7;
+  --paper: #f7f4ed;
+  --fg: #1c1b17;
+  --fg-2: #5c584f;
+  --line: rgba(28, 27, 23, 0.12);
+  font-family: 'Inter Variable', system-ui, sans-serif;
+  font-optical-sizing: auto;
   color: var(--fg);
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
@@ -47,13 +48,12 @@ a {
 .r-bar button {
   font: inherit;
   font-size: 14px;
-  font-weight: 500;
-  height: 38px;
-  padding: 0 16px;
-  border-radius: 999px;
-  border: 0;
-  background: var(--fg);
-  color: var(--paper);
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg);
   cursor: pointer;
 }
 
@@ -62,27 +62,13 @@ a {
   margin: 0 auto 64px;
   padding: 56px 64px;
   background: var(--paper);
-  border-radius: 20px;
-  box-shadow: 0 30px 60px -30px rgb(60 40 20 / 0.25);
+  border: 1px solid var(--line);
+  border-radius: 12px;
 }
 
 .r-head {
-  display: flex;
-  gap: 22px;
-  align-items: center;
   padding-bottom: 26px;
   border-bottom: 1px solid var(--line);
-}
-.r-mark {
-  display: grid;
-  grid-template-columns: repeat(3, 14px);
-  gap: 3px;
-  flex: none;
-}
-.r-mark span {
-  width: 14px;
-  height: 14px;
-  border-radius: 3.5px;
 }
 h1 {
   margin: 0;
@@ -146,7 +132,7 @@ h3 span {
 .r-item p {
   font-size: 14px;
   line-height: 1.55;
-  color: rgb(20 20 19 / 0.82);
+  color: var(--fg-2);
 }
 .r-item p {
   margin: 6px 0 0;
@@ -171,7 +157,7 @@ h3 span {
 }
 .r-skills dd {
   margin: 0;
-  color: rgb(20 20 19 / 0.82);
+  color: var(--fg-2);
 }
 
 @media (max-width: 700px) {
